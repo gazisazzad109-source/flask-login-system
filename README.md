@@ -93,3 +93,5 @@ Once the server starts, open your browser and navigate to:
 ## 🤝 Contributing
 
 Contributions, issues, and feature requests are welcome! Feel free to fork this repository and submit a pull request.
+
+Practicing open-source Pull Request workflow.
